@@ -147,6 +147,7 @@ vikor.mvrank <- function(x, weights = NULL, v = 0.5, ...) {
   #
   class(res) <- c("vikor", class(res))
   attr(res, "ranking.method") <- x$method
+  attr(res, "weights") <- weights
   #
   res
 }

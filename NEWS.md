@@ -2,6 +2,8 @@
 
 ### User-visible changes
 
+* A new function `Q.plot` was added to facilitate sensitivity analysis for the VIKOR and fuzzy-VIKOR methods.
+
 * Metadata for `mvnma`, `mvrank`, and `netsplit.mvnma` objects is now stored in
   named list elements rather than attributes.
 

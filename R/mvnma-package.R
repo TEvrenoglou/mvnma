@@ -152,7 +152,7 @@
 #' @importFrom graphics text
 #' @importFrom stats complete.cases quantile relevel pnorm qnorm runif sd
 #' @importFrom utils combn packageVersion packageDescription capture.output modifyList
-#' @importFrom ggplot2 ggplot aes geom_tile geom_line geom_point geom_text scale_fill_gradient guides guide_colourbar guide_legend labs xlab ylab ylim scale_y_discrete theme theme_void theme_minimal element_text element_blank
+#' @importFrom ggplot2 ggplot aes geom_tile geom_line geom_point geom_text scale_fill_gradient guides guide_colourbar guide_legend labs xlab ylab ylim scale_y_discrete scale_x_continuous theme theme_void theme_minimal element_text element_blank coord_cartesian
 #' @importFrom forcats fct_rev
 #' @export as.mcmc
 
